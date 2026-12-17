@@ -45,7 +45,7 @@
 
 | 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
-| **ops-blas** | ops-blas是CANN （Compute Architecture for Neural Networks）算子库中提供高性能线性代数计算以及轻量化GEMM调用的算子库 | 算子库 | 待补充；原表状态：正在进行 |
+| **ops-blas** | ops-blas是CANN （Compute Architecture for Neural Networks）算子库中提供高性能线性代数计算以及轻量化GEMM调用的算子库 | 算子库 | 待补充 |
 | **AscendEvolve** | AscendEvolve是一套agentic的Ascend算子优化框架，目前涵盖了知识库构建、书搜索和遗传算法等内容，后续会持续新增新的内容。 | 优化框架 | 待补充 |
 | **CANN-Bench** | 评测AI在处理CANN领域代码任务的能力，涵盖算子生成、算子优化等领域，支撑模型选型、训练效果评估，统一量化评估标准，识别Agent能力短板，构建CANN领域评测平台，推动AI能力在CANN领域的持续演进。 | 评测 · 平台 | [项目官网](https://cannbench.com/) |
 | **CANNBot DSL** | 基于 CANNBot-DSL 的 Ascend NPU 复杂算子示例集合。 | 算子示例 | [GitCode](https://gitcode.com/cann/cannbot-dsl) |
