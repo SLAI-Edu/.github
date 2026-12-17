@@ -41,7 +41,7 @@
 
 ### 人工智能理论与系统中心
 
-| 项目 | 简介 | 资源类型 | 访问入口 |
+| 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
 | **ops-blas** | CANN 算子库中的高性能线性代数计算与轻量化 GEMM 调用算子库。 | 工具 · 算子库 | 待补充；原清单标注“正在进行” |
 | **AscendEvolve** | 面向 Ascend 算子优化的智能体框架，涵盖知识库构建、搜索与遗传算法等。 | 工具 · 优化框架 | 待补充 |
@@ -51,7 +51,7 @@
 
 ### 科学与工程智能中心
 
-| 项目 | 简介 | 资源类型 | 访问入口 |
+| 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
 | **具身智能体安全审计数据仿真与能力评估** | 面向智能网联系统等具身智能应用，研究安全测试任务自动生成、可复现数据构建及工具能力评估。 | 数据集 · 评测 | 待补充；原清单标注“在研” |
 | **EnergyTSF** | 明月·万象新能源出力预测 Agent Harness 框架：结合自然语言驱动的智能体工作流与可审计的 AutoML 执行，支持预测、回测和模型更新。 | 工具 · 智能体框架 | [GitHub](https://github.com/SLAI-wanxiang-automl/EnergyTSF) |
@@ -61,14 +61,14 @@
 
 ### 社会科学智能中心
 
-| 项目 | 简介 | 资源类型 | 访问入口 |
+| 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
 | **WonderEcon** | 交互式大语言模型智能体经济模拟系统。 | 平台 · 智能体 | [GitHub](https://github.com/Planet-300894/WonderEcon) |
 | **EconSafeBench** | 经济智能体安全评测数据集及相关评测代码。 | 数据集 · 评测 | [GitHub](https://github.com/lingyz0921-cuhk/EconSafeBench) |
 
 ### 具身智能与计算机视觉中心
 
-| 项目 | 简介 | 资源类型 | 访问入口 |
+| 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
 | **SolarWM** | 视频基座 MiniMax-H3 的流式少步交互世界模型，提供代码、权重及预编码数据相关资料。 | 模型 · 研究资源 | [GitHub](https://github.com/Junchao-cs/SolarWM) · [项目主页](https://junchao-cs.github.io/SolarWM-Web/) |
 
@@ -76,7 +76,7 @@
 
 ### 语言模型与人机交互中心
 
-| 项目 | 简介 | 资源类型 | 访问入口 |
+| 项目名称 | 简介 | 资源类型 | 访问入口 |
 | :--- | :--- | :--- | :--- |
 | **Speech Information Processing** | 为学院博士生课程开发的 Python Notebooks 与教学材料，涵盖语音信息处理的基础概念和计算方法，支持实践学习与研究训练。 | 教学 · Notebooks | [GitHub](https://github.com/matsui-tomoko/speech-information-processing) |
 | **ArgGenBench** | 复杂受控论证生成评测基准，覆盖主题、立场、长度、风格、论辩策略、目标受众和关键内容要点，包含 82 个主题与 803 条生成指令。 | 数据集 · 评测 | [GitHub](https://github.com/bj-jin/ArgGenBench) |
