@@ -24,7 +24,7 @@
 
 ## 精选项目
 
-| 项目 | 可以探索什么 | 方向 | 入口 |
+| 项目名称 | 可以探索什么 | 方向 | 入口 |
 | :--- | :--- | :--- | :--- |
 | **CANN-Bench** | 面向 CANN 领域代码任务的 AI 能力评测，覆盖算子生成与优化。 | AI 系统 · 评测 | [项目官网](https://cannbench.com/) |
 | **EnergyTSF** | 结合智能体工作流与 AutoML，支持新能源出力预测、滚动回测与模型更新。 | 科学与工程智能 | [GitHub](https://github.com/SLAI-wanxiang-automl/EnergyTSF) |
