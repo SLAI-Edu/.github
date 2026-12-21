@@ -76,7 +76,7 @@
 | :--- | :--- | :--- | :--- |
 | **视频基座MiniMax-H3的流式少步交互世界模型** |   此次升级以330亿参数模型为基础，实现原生768P画面生成与4步推理，在游戏场景中展现出强劲的零样本泛化能力。 | 世界模型 | [GitHub](https://github.com/Junchao-cs/SolarWM) · [项目主页](https://junchao-cs.github.io/SolarWM-Web/) |
 
-视频基座MiniMax-H3的流式少步交互世界模型相关来源：https://mp.weixin.qq.com/s/keebdzHQrHqOwhtMfz6c_Q 
+视频基座MiniMax-H3的流式少步交互世界模型相关报道：https://mp.weixin.qq.com/s/keebdzHQrHqOwhtMfz6c_Q 
 
 <br>
 <br>
